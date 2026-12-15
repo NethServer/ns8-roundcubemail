@@ -93,7 +93,7 @@ port = domain['port']
 
 openldap = f"""$config['ldap_public']['public'] = array(
     'name'                   => 'Public LDAP Addressbook',
-    'hosts'                  => array('ldap://10.0.2.2:{port}'),
+    'hosts'                  => array('ldap://cluster-localnode:{port}'),
     'port'                   => {port},
     'use_tls'                => false,
     'user_specific'          => false,
@@ -123,7 +123,7 @@ $config['autocomplete_addressbooks'] = array('sql','public');
 
 ad = f"""$config['ldap_public']['public'] = array(
     'name'                   => 'Public LDAP Addressbook',
-    'hosts'                  => array('ldap://10.0.2.2:{port}'),
+    'hosts'                  => array('ldap://cluster-localnode:{port}'),
     'port'                   => {port},
     'use_tls'                => false,
     'user_specific'          => false,
