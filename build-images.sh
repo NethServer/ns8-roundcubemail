@@ -14,7 +14,7 @@ images=()
 repobase="${REPOBASE:-ghcr.io/nethserver}"
 # Configure the image name
 reponame="roundcubemail"
-roundcube_image="docker.io/roundcube/roundcubemail:1.7.7-apache@sha256:8641bc68a66dac8929aef6782c32c18aa247413a0f0b571e16204039ad2e5497"
+roundcube_image="docker.io/roundcube/roundcubemail:1.7.7-apache@sha256:b8aacdf414af64f9d5dd457189fbbca24421f85560a03113ccb22289cc9b595d"
 
 # Extract the upstream version from the image tag, to set it in the metadata
 roundcube_tag="${roundcube_image%@*}"
